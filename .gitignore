@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+# scores and logs never belong here
+data/*
+!data/README.md
+*.eval
+logs/
+SHADE-Arena/

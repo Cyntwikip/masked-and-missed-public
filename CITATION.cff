@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "Masked and Missed: do privacy filters hide harmful AI agents?"
+authors:
+  - given-names: Jude Michael
+    family-names: Teves
+  - given-names: Mae Grace
+    family-names: Baybay
+  - given-names: Michael
+    family-names: Urmanita
+  - given-names: Ahmed
+    family-names: Ghoor
+date-released: 2026-12-12
+license: MIT
